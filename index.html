@@ -1,0 +1,132 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>实验8 - HTML标签演示</title>
+    <script src="random-image.js"></script>
+</head>
+<body bgcolor="#F5F5F5">
+    
+    <!-- 背景音乐播放器 - 使用图片作为背景 -->
+    <div style="position: fixed; bottom: 20px; right: 20px; z-index: 2000; 
+                background-image: url('images/IMG_6300.jpg'); 
+                background-size: cover; 
+                background-position: center;
+                padding: 15px; 
+                border-radius: 20px; 
+                box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+                border: 3px solid #FFD700;
+                transform: rotate(-2deg);">
+        <p style="margin: 0 0 8px 0; font-size: 14px; color: #FFF; text-shadow: 2px 2px 4px #000; font-weight: bold;">🎵 背景音乐 🎵</p>
+        <audio controls autoplay loop style="width: 250px; opacity: 0.95;">
+            <source src="media/薛之谦 - 遗憾 (Live).mp3" type="audio/mpeg">
+            您的浏览器不支持音频播放
+        </audio>
+        <p style="margin: 8px 0 0 0; font-size: 11px; color: #FFF; text-shadow: 1px 1px 2px #000; font-weight: bold;">薛之谦 - 遗憾 </p>
+    </div>
+    
+    <!-- 固定在屏幕中间的图片 -->
+    <div style="position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 500; opacity: 0.6;">
+        <img src="images/IMG_6301.jpg" alt="中心装饰图" style="width: 400px; height: auto; box-shadow: 0 0 50px rgba(255,215,0,0.5); animation: pulse 3s infinite;">
+    </div>
+    
+    <style>
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.6; }
+            50% { transform: scale(1.05); opacity: 0.5; }
+        }
+    </style>
+    
+    <!-- 随机移动的图片 -->
+    <img id="randomImage" src="images/unnamed.jpg" alt="随机移动图片" 
+         style="position: fixed; width: 300px; height: auto; z-index: 1000; transition: all 0.5s ease;">
+    
+    <!-- 页面标题 -->
+    <h1 style="text-align: center; color: #2C3E50;">🌐 计网实验8 - HTML标签演示</h1>
+    
+    <!-- 导航菜单 -->
+    <div style="text-align: center; background-color: #3498DB; padding: 10px;">
+        <a href="index.html" style="margin: 0 15px; text-decoration: none; color: white;"><b>🏠 首页</b></a> |
+        <a href="personal.html" style="margin: 0 15px; text-decoration: none; color: white;"><b>👤 个人主页</b></a> |
+        <a href="about.html" style="margin: 0 15px; text-decoration: none; color: white;"><b>📖 关于</b></a>
+    </div>
+    
+    <hr>
+    
+    <!-- 文本格式化演示 -->
+    <h2>📝 一、文本格式化标签</h2>
+    <p>这是一个普通段落。下面展示各种文本格式:</p>
+    <ul>
+        <li><b>粗体文本</b> - 使用 &lt;b&gt; 标签</li>
+        <li><i>斜体文本</i> - 使用 &lt;i&gt; 标签</li>
+        <li><u>下划线文本</u> - 使用 &lt;u&gt; 标签</li>
+        <li><s>删除线文本</s> - 使用 &lt;s&gt; 标签</li>
+        <li><big>大号文本</big> - 使用 &lt;big&gt; 标签</li>
+    </ul>
+    
+    <br>
+    
+    <!-- 标题层级演示 -->
+    <h2>📊 二、标题层级演示</h2>
+    <h1>这是 H1 标题 - 最大</h1>
+    <h2>这是 H2 标题</h2>
+    <h3>这是 H3 标题</h3>
+    <h4>这是 H4 标题</h4>
+    <h5>这是 H5 标题 - 最小</h5>
+    
+    <br>
+    
+    <!-- 颜色演示 -->
+    <h2>🎨 三、颜色和样式</h2>
+    <p>
+        <font color="#FF0000">红色文字</font> | 
+        <font color="#00FF00">绿色文字</font> | 
+        <font color="#0000FF">蓝色文字</font> | 
+        <font color="#FF00FF">紫色文字</font> | 
+        <font color="#FFA500">橙色文字</font>
+    </p>
+    
+    <br>
+    
+    <!-- 预格式化文本 -->
+    <h2>💻 四、预格式化文本</h2>
+    <pre>
+    这是预格式化文本
+    保留    空格    和
+    换行
+    </pre>
+    
+    <br>
+    
+    <!-- 超链接演示 -->
+    <h2>🔗 五、超链接</h2>
+    <p>
+        <a href="https://www.baidu.com" target="_blank">百度搜索(新窗口打开)</a><br>
+        <a href="http://www.w3school.com.cn/" target="_blank">W3School教程</a><br>
+        <a href="personal.html">查看我的个人页面</a><br>
+        <a href="about.html">关于本站</a><br>
+        <a href="documents/实验报告模板.doc">📥 下载实验报告模板(Word文档)</a>
+    </p>
+    
+    <br>
+    
+    <!-- 动态效果 -->
+    <h2>✨ 六、动态效果</h2>
+    <marquee>🎉 欢迎来到我的网页!这是一个滚动的文字效果!</marquee>
+    
+    <br>
+    
+    <!-- 页脚 -->
+    <hr>
+    <p style="text-align: center; color: #7F8C8D;">
+        <small>
+            © 2026 计网实验8 | 
+            <a href="index.html">首页</a> | 
+            <a href="personal.html">个人主页</a> | 
+            <a href="about.html">关于</a> | 
+            实验日期: 2026-01-06
+        </small>
+    </p>
+    
+</body>
+</html>

@@ -1,0 +1,218 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>关于本站 - 计网实验8</title>
+    <script src="random-image.js"></script>
+</head>
+<body bgcolor="#FFF8DC">
+    
+    <!-- 背景音乐播放器 - 使用图片作为背景 -->
+    <div style="position: fixed; bottom: 20px; right: 20px; z-index: 2000; 
+                background-image: url('images/IMG_6300.jpg'); 
+                background-size: cover; 
+                background-position: center;
+                padding: 15px; 
+                border-radius: 20px; 
+                box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+                border: 3px solid #FFD700;
+                transform: rotate(-2deg);">
+        <p style="margin: 0 0 8px 0; font-size: 14px; color: #FFF; text-shadow: 2px 2px 4px #000; font-weight: bold;">🎵 背景音乐 🎵</p>
+        <audio controls autoplay loop style="width: 250px; opacity: 0.95;">
+            <source src="media/薛之谦 - 遗憾 (Live).mp3" type="audio/mpeg">
+            您的浏览器不支持音频播放
+        </audio>
+        <p style="margin: 8px 0 0 0; font-size: 11px; color: #FFF; text-shadow: 1px 1px 2px #000; font-weight: bold;">薛之谦 - 遗憾 </p>
+    </div>
+    
+    <!-- 固定在屏幕中间的图片 -->
+    <div style="position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 500; opacity: 0.6;">
+        <img src="images/IMG_6301.jpg" alt="中心装饰图" style="width: 400px; height: auto; box-shadow: 0 0 50px rgba(255,215,0,0.5); animation: pulse 3s infinite;">
+    </div>
+    
+    <style>
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.6; }
+            50% { transform: scale(1.05); opacity: 0.5; }
+        }
+    </style>
+    
+    <!-- 随机移动的图片 -->
+    <img id="randomImage" src="images/unnamed.jpg" alt="随机移动图片" 
+         style="position: fixed; width: 300px; height: auto; z-index: 1000; transition: all 0.5s ease;">
+    
+    <!-- 页面头部 -->
+    <div style="text-align: center; padding: 20px; background-color: #FF6B6B; color: white;">
+        <h1>📖 关于本站</h1>
+        <p><i>计网实验8项目介绍</i></p>
+    </div>
+    
+    <br>
+    
+    <!-- 导航菜单 -->
+    <div style="text-align: center; background-color: #FFE66D; padding: 10px;">
+        <a href="index.html" style="margin: 0 15px; text-decoration: none; color: #2C3E50;"><b>🏠 首页</b></a> |
+        <a href="personal.html" style="margin: 0 15px; text-decoration: none; color: #2C3E50;"><b>👤 个人主页</b></a> |
+        <a href="about.html" style="margin: 0 15px; text-decoration: none; color: #2C3E50;"><b>📖 关于</b></a>
+    </div>
+    
+    <br>
+    
+    <!-- 网站介绍 -->
+    <div style="margin: 20px; padding: 20px; background-color: white; border: 2px solid #FF6B6B;">
+        <h2><font color="#FF6B6B">🌐 网站简介</font></h2>
+        <p>
+            这是一个<b>计网实验8</b>项目,旨在学习和掌握Web服务器的配置以及HTML网页制作技能。
+        </p>
+        <p>
+            本网站包含以下内容:
+        </p>
+        <ul>
+            <li><b>首页</b> - 展示各种HTML标签的使用方法</li>
+            <li><b>个人主页</b> - 展示个人信息、技能和兴趣爱好</li>
+            <li><b>关于页面</b> - 介绍网站的目的和结构</li>
+        </ul>
+    </div>
+    
+    <br>
+    
+    <!-- 技术栈 -->
+    <div style="margin: 20px; padding: 20px; background-color: white; border: 2px solid #4ECDC4;">
+        <h2><font color="#4ECDC4">💻 技术栈</font></h2>
+        <table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+            <tr bgcolor="#4ECDC4" style="color: white;">
+                <th>技术</th>
+                <th>说明</th>
+            </tr>
+            <tr>
+                <td><b>HTML 4.01</b></td>
+                <td>网页结构和内容</td>
+            </tr>
+            <tr bgcolor="#F0F0F0">
+                <td><b>Python HTTP Server</b></td>
+                <td>Web服务器</td>
+            </tr>
+            <tr>
+                <td><b>内联样式</b></td>
+                <td>简单的页面美化</td>
+            </tr>
+        </table>
+    </div>
+    
+    <br>
+    
+    <!-- 项目结构 -->
+    <div style="margin: 20px; padding: 20px; background-color: white; border: 2px solid #95E1D3;">
+        <h2><font color="#38ADA9">📁 项目结构</font></h2>
+        <pre style="background-color: #F5F5F5; padding: 15px; border-left: 4px solid #38ADA9;">
+web-project/
+├── index.html          (主页 - 默认页面)
+├── personal.html       (个人主页)
+├── about.html          (关于页面)
+├── server_config.py    (服务器配置脚本)
+├── README.md          (项目说明)
+├── images/            (图片文件夹)
+├── media/             (多媒体文件夹)
+└── documents/         (文档文件夹)
+    └── 实验报告模板.doc
+        </pre>
+    </div>
+    
+    <br>
+    
+    <!-- 实验文档下载 -->
+    <div style="margin: 20px; padding: 20px; background-color: #FFF3CD; border: 2px solid #FFC107;">
+        <h2><font color="#F57C00">📄 实验文档</font></h2>
+        <p>
+            <big>点击下载实验相关文档:</big>
+        </p>
+        <ul>
+            <li>
+                <a href="documents/实验报告模板.doc" style="color: #D84315; font-size: 16px;">
+                    <b>📥 下载实验报告模板 (Word文档)</b>
+                </a>
+            </li>
+        </ul>
+        <p>
+            <i>提示: 点击上面的链接可以下载Word文档模板,用于撰写实验报告。</i>
+        </p>
+    </div>
+    
+    <br>
+    
+    <!-- 学习资源 -->
+    <div style="margin: 20px; padding: 20px; background-color: white; border: 2px solid #9B59B6;">
+        <h2><font color="#8E44AD">📚 学习资源</font></h2>
+        <p>推荐的学习网站:</p>
+        <ol>
+            <li><a href="http://www.w3school.com.cn/" target="_blank">W3School - HTML教程</a></li>
+            <li><a href="https://developer.mozilla.org/zh-CN/" target="_blank">MDN Web文档</a></li>
+            <li><a href="https://www.runoob.com/html/html-tutorial.html" target="_blank">菜鸟教程 - HTML</a></li>
+        </ol>
+    </div>
+    
+    <br>
+    
+    <!-- 实验要求 -->
+    <div style="margin: 20px; padding: 20px; background-color: white; border: 2px solid #E74C3C;">
+        <h2><font color="#C0392B">✅ 实验要求完成情况</font></h2>
+        <table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+            <tr bgcolor="#E74C3C" style="color: white;">
+                <th>要求</th>
+                <th>状态</th>
+            </tr>
+            <tr>
+                <td>至少3个网页</td>
+                <td style="text-align: center;"><font color="green"><b>✓ 完成</b></font></td>
+            </tr>
+            <tr bgcolor="#F0F0F0">
+                <td>两个文件夹</td>
+                <td style="text-align: center;"><font color="green"><b>✓ 完成</b></font></td>
+            </tr>
+            <tr>
+                <td>包含Word文档链接</td>
+                <td style="text-align: center;"><font color="green"><b>✓ 完成</b></font></td>
+            </tr>
+            <tr bgcolor="#F0F0F0">
+                <td>网页间可以跳转</td>
+                <td style="text-align: center;"><font color="green"><b>✓ 完成</b></font></td>
+            </tr>
+            <tr>
+                <td>设置默认页面</td>
+                <td style="text-align: center;"><font color="green"><b>✓ 完成</b></font></td>
+            </tr>
+        </table>
+    </div>
+    
+    <br>
+    
+    <!-- 动态效果 -->
+    <div style="margin: 20px; padding: 20px; background-color: #E8F8F5; border: 2px solid #1ABC9C;">
+        <marquee behavior="alternate" scrollamount="3">
+            <font color="#16A085" size="4">
+                <b>🎉 感谢访问本站!祝你学习愉快! 🎉</b>
+            </font>
+        </marquee>
+    </div>
+    
+    <br>
+    
+    <!-- 页脚 -->
+    <hr>
+    <div style="text-align: center; padding: 20px; background-color: #34495E; color: white;">
+        <p>
+            <a href="index.html" style="color: #ECF0F1; margin: 0 10px;">首页</a> |
+            <a href="personal.html" style="color: #ECF0F1; margin: 0 10px;">个人主页</a> |
+            <a href="about.html" style="color: #ECF0F1; margin: 0 10px;">关于</a>
+        </p>
+        <p style="color: #BDC3C7;">
+            <small>
+                © 2026 计网实验8项目 | 
+                实验日期: 2026-01-06 | 
+                <a href="mailto:zhangsan@example.com" style="color: #ECF0F1;">联系我们</a>
+            </small>
+        </p>
+    </div>
+    
+</body>
+</html>

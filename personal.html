@@ -1,0 +1,175 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>个人主页 - Yanglin Su</title>
+    <script src="random-image.js"></script>
+</head>
+<body bgcolor="#E8F4F8">
+    
+    <!-- 背景音乐播放器 - 使用图片作为背景 -->
+    <div style="position: fixed; bottom: 20px; right: 20px; z-index: 2000; 
+                background-image: url('images/IMG_6300.jpg'); 
+                background-size: cover; 
+                background-position: center;
+                padding: 15px; 
+                border-radius: 20px; 
+                box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+                border: 3px solid #FFD700;
+                transform: rotate(-2deg);">
+        <p style="margin: 0 0 8px 0; font-size: 14px; color: #FFF; text-shadow: 2px 2px 4px #000; font-weight: bold;">🎵 背景音乐 🎵</p>
+        <audio controls autoplay loop style="width: 250px; opacity: 0.95;">
+            <source src="media/薛之谦 - 遗憾 (Live).mp3" type="audio/mpeg">
+            您的浏览器不支持音频播放
+        </audio>
+        <p style="margin: 8px 0 0 0; font-size: 11px; color: #FFF; text-shadow: 1px 1px 2px #000; font-weight: bold;">薛之谦 - 遗憾 </p>
+    </div>
+    
+    <!-- 固定在屏幕中间的图片 -->
+    <div style="position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 500; opacity: 0.6;">
+        <img src="images/IMG_6301.jpg" alt="中心装饰图" style="width: 400px; height: auto; box-shadow: 0 0 50px rgba(255,215,0,0.5); animation: pulse 3s infinite;">
+    </div>
+    
+    <style>
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.6; }
+            50% { transform: scale(1.05); opacity: 0.5; }
+        }
+    </style>
+    
+    <!-- 随机移动的图片 -->
+    <img id="randomImage" src="images/unnamed.jpg" alt="随机移动图片" 
+         style="position: fixed; width: 300px; height: auto; z-index: 1000; transition: all 0.5s ease;">
+    
+    <!-- 页面头部 -->
+    <div style="text-align: center; padding: 20px; background-color: #3498DB; color: white;">
+        <h1>👨 个人主页</h1>
+        <p><i>欢迎来到我的个人空间</i></p>
+    </div>
+    
+    <!-- 导航菜单 -->
+    <div style="text-align: center; background-color: #5DADE2; padding: 10px;">
+        <a href="index.html" style="margin: 0 15px; text-decoration: none; color: white;"><b>🏠 首页</b></a> |
+        <a href="personal.html" style="margin: 0 15px; text-decoration: none; color: white;"><b>👤 个人主页</b></a> |
+        <a href="about.html" style="margin: 0 15px; text-decoration: none; color: white;"><b>📖 关于</b></a>
+    </div>
+    
+    <br>
+    
+    <!-- 第一部分: 个人简介 -->
+    <div style="margin: 20px; padding: 15px; background-color: white; border-left: 5px solid #3498DB;">
+        <h2><font color="#2C3E50">📋 个人简介</font></h2>
+        <p>
+            <b>姓名:</b> 苏洋霖<br>
+            <b>专业:</b> 智能医学工程<br>
+            <b>年级:</b> 大三<br>
+        </p>
+        <p>
+            大家好!我是一名热爱<u>Web开发</u>的学生,正在学习HTML、CSS和JavaScript等前端技术。
+            这个网页是我在<b>计算机网络实验作业</b>中制作的,希望通过不断学习和实践,
+        </p>
+    </div>
+    
+    <br>
+    
+    <!-- 第二部分: 技能特长 -->
+    <div style="margin: 20px; padding: 15px; background-color: white; border-left: 5px solid #2ECC71;">
+        <h2><font color="#27AE60">💡 技能特长</font></h2>
+        <h3>编程语言:</h3>
+        <ul>
+            <li><font color="#3776AB">Python</font> - 熟练掌握</li>
+            <li><font color="#F7DF1E">JavaScript</font> - 了解基础</li>
+            <li><font color="#E34F26">HTML/CSS</font> - 基础扎实</li>
+            <li><font color="#00758F">C++</font> - 了解基础</li>
+        </ul>
+        
+        <h3>开发工具:</h3>
+        <ul>
+            <li>VS Code - 主力编辑器</li>
+            <li>Git - 版本控制</li>
+            <li>Chrome DevTools - 调试工具</li>
+        </ul>
+    </div>
+    
+    <br>
+    
+    <!-- 第三部分: 兴趣爱好 -->
+    <div style="margin: 20px; padding: 15px; background-color: white; border-left: 5px solid #E74C3C;">
+        <h2><font color="#C0392B">🎯 兴趣爱好</font></h2>
+        <p>除了编程,我还有很多其他爱好:</p>
+        <ol>
+            <li><b>阅读</b> - 喜欢阅读技术书籍和科幻小说</li>
+            <li><b>运动</b> - 每周坚持跑步和打篮球</li>
+            <li><b>音乐</b> - 喜欢听流行音乐和轻音乐</li>
+            <li><b>旅行</b> - 喜欢探索新的城市和文化</li>
+        </ol>
+        
+        <p>
+            <i>"生活不止眼前的代码,还有诗和远方。"</i>
+        </p>
+    </div>
+    
+    <br>
+    
+    <!-- 第四部分: 学习计划 -->
+    <div style="margin: 20px; padding: 15px; background-color: white; border-left: 5px solid #9B59B6;">
+        <h2><font color="#8E44AD">📚 学习计划</font></h2>
+        <h3>近期目标 (2026年):</h3>
+        <pre>
+    ✓ 完成计网实验8
+    □ 学习JavaScript高级特性
+    □ 掌握React框架
+    □ 完成一个个人项目
+    □ 参加编程竞赛
+        </pre>
+        
+        <p>
+            <marquee behavior="scroll" direction="left" scrollamount="5">
+                🚀 持续学习,不断进步!加油!
+            </marquee>
+        </p>
+    </div>
+    
+    <br>
+    
+    <!-- 第五部分: 联系方式 -->
+    <div style="margin: 20px; padding: 15px; background-color: white; border-left: 5px solid #F39C12;">
+        <h2><font color="#D68910">📧 联系方式</font></h2>
+        <p>
+            <b>Email:</b> <a href="su15377888096@126.com">su15377888096@126.com</a><br>
+        </p>
+        
+        <p>
+            <font color="#E67E22">
+                <b>欢迎与我交流学习!</b>
+            </font>
+        </p>
+    </div>
+    
+    <br>
+    
+    <!-- 页脚导航 -->
+    <hr>
+    <div style="text-align: center; padding: 20px;">
+        <p>
+            <a href="index.html" style="text-decoration: none; color: #3498DB; font-size: 18px; margin: 0 10px;">
+                <b>🏠 首页</b>
+            </a> |
+            <a href="personal.html" style="text-decoration: none; color: #3498DB; font-size: 18px; margin: 0 10px;">
+                <b>👤 个人主页</b>
+            </a> |
+            <a href="about.html" style="text-decoration: none; color: #3498DB; font-size: 18px; margin: 0 10px;">
+                <b>📖 关于</b>
+            </a>
+        </p>
+        <p style="color: #7F8C8D;">
+            <small>
+                © 2026 Yanglin Su</Sub>的个人主页 | 
+                最后更新: 2026-01-06 | 
+                <a href="https://www.w3school.com.cn/" target="_blank">HTML学习资源</a>
+            </small>
+        </p>
+    </div>
+    
+</body>
+</html>
